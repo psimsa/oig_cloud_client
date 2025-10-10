@@ -1,0 +1,11 @@
+[project]
+name = "oig-cloud-client"
+version = "1.0.0"
+description = "A client library for the OIG Cloud API."
+dependencies = [
+    "aiohttp>=3.8.0"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
